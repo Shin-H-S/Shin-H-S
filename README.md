@@ -40,8 +40,8 @@ AI 제품을 만들고, 측정하고, 운영합니다 —
 
 | 프로젝트 | 역할 | 한 일 · 결과 |
 |---|---|---|
-| **[Bidcoin](https://github.com/BidMind/Bidcoin)**<br>공공조달 RFP 분석 RAG | RAG 코어<br>(5인 팀) | embedding·retriever·reranker·RAG API v2→v4 구현, LLM-as-Judge 평가 루프(47문항·6지표) 11회 반복 — correctness **0.425 → 0.782 (+84%)**, context recall **+48.6%** |
-| **[Go_Gachi](https://github.com/Shin-H-S/Go_Gachi)**<br>소상공인 AI 광고 크리에이티브 생성 | 팀장<br>BE 파이프라인 | 이미지 생성 파이프라인 설계, 타이밍 로그로 구간별 병목 실측, 생성 응답 base64 → URL 전환으로 페이로드 **2.12MB → 0.3KB** |
+| **[Bidcoin](https://github.com/BidMind/Bidcoin)**<br>공공조달 RFP 분석 RAG | RAG 코어<br>(5인 팀) | embedding·retriever·reranker·RAG API v2→v4 구현, LLM-as-Judge 평가 루프(47문항·6지표) 11회 반복 — correctness **0.52 → 0.78 (+50%)**, context recall **+49%** |
+| **[Go_Gachi](https://github.com/Shin-H-S/Go_Gachi)**<br>소상공인 AI 광고 크리에이티브 생성 | 팀장<br>BE 파이프라인 | 이미지 생성 파이프라인 설계, 타이밍 로그로 구간별 병목 실측, 생성 응답 base64 → URL 전환으로 페이로드 **2.1MB → 0.5KB** |
 | **[알약 객체 탐지](https://github.com/Shin-H-S/Code_it-Basic-Project)**<br>YOLOv11 경구약 이미지 탐지 | 모델·실험 리드<br>(공동) | copy-paste 증강 파이프라인 구현, 증강 조합 통제 실험으로 mAP50-95 **+1.4~1.5%p** — Kaggle Public **0.95581** (mAP@[0.75:0.95]) |
 
 ## 🛠 기술 스택
