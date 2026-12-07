@@ -28,7 +28,7 @@ AI 제품을 만들고, 측정하고, 운영합니다 —
 
 `FastAPI` · `Next.js 16` · `Celery/Redis` · `Playwright` · `Lighthouse` · `LLM API` · `PostgreSQL`
 
-**커밋 479 · 머지 199 · 테스트 919** — [개발일지](https://shin-h-s.github.io/devlog.html)
+**커밋 494 · 머지 204 · 테스트 968** — [개발일지](https://shin-h-s.github.io/devlog.html)
 
 > 🔎 **조사 에이전트 운영 중** — 인시던트가 열리면 도구 루프로 검사 결과를 직접 조사해
 > 원인을 7유형으로 분류하고 조치를 제안하는 LLM 에이전트가 자동으로 붙습니다. 평가부터 먼저 — 실측 사고를
